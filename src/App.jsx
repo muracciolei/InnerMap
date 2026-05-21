@@ -8,6 +8,7 @@ import NodeRenderer from './components/NodeRenderer.jsx'
 import PathBreadcrumb from './components/PathBreadcrumb.jsx'
 import LoadingState from './components/LoadingState.jsx'
 import CrisisSupport from './components/CrisisSupport.jsx'
+import PwaUpdatePrompt from './components/PwaUpdatePrompt.jsx'
 
 const STORAGE_KEY = 'innermap_api_key'
 
@@ -249,6 +250,7 @@ export default function App() {
       {showCrisis && (
         <CrisisSupport lang={lang} onContinue={() => setShowCrisis(false)} />
       )}
+      <PwaUpdatePrompt />
     </div>
   )
 }

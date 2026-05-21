@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Solid background (required for maskable — fills entire canvas) -->
+  <rect width="512" height="512" fill="#07070e"/>
+
+  <!-- Outer ring — 30% padding from edge gives safe zone -->
+  <circle cx="256" cy="256" r="140" fill="none" stroke="rgba(139,124,248,0.25)" stroke-width="2"/>
+  <circle cx="256" cy="256" r="100" fill="none" stroke="rgba(139,124,248,0.15)" stroke-width="1.5"/>
+
+  <!-- Cardinal dots -->
+  <circle cx="256" cy="116" r="8" fill="#c8a96e" opacity="0.8"/>
+  <circle cx="256" cy="396" r="8" fill="#c8a96e" opacity="0.8"/>
+  <circle cx="116" cy="256" r="8" fill="#c8a96e" opacity="0.8"/>
+  <circle cx="396" cy="256" r="8" fill="#c8a96e" opacity="0.8"/>
+
+  <!-- Spoke lines -->
+  <line x1="256" y1="124" x2="256" y2="220" stroke="rgba(139,124,248,0.45)" stroke-width="1.5"/>
+  <line x1="256" y1="292" x2="256" y2="388" stroke="rgba(139,124,248,0.45)" stroke-width="1.5"/>
+  <line x1="124" y1="256" x2="220" y2="256" stroke="rgba(139,124,248,0.45)" stroke-width="1.5"/>
+  <line x1="292" y1="256" x2="388" y2="256" stroke="rgba(139,124,248,0.45)" stroke-width="1.5"/>
+
+  <!-- Center glow -->
+  <circle cx="256" cy="256" r="36" fill="rgba(139,124,248,0.15)"/>
+  <circle cx="256" cy="256" r="24" fill="rgba(139,124,248,0.25)" stroke="rgba(139,124,248,0.6)" stroke-width="1.5"/>
+  <circle cx="256" cy="256" r="10" fill="#8b7cf8"/>
+</svg>
